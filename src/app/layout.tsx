@@ -5,11 +5,15 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
-const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-serif" });
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  variable: "--font-serif",
+});
 
 export const metadata: Metadata = {
-  title: "Trineta Jewels | Premium Jewelry",
-  description: "Discover timeless elegance with our collection of premium gold and diamond jewelry.",
+  title: "Trinetra Jewels | Premium Jewelry",
+  description:
+    "Discover timeless elegance with our collection of premium gold and diamond jewelry.",
 };
 
 export default function RootLayout({
@@ -23,9 +27,7 @@ export default function RootLayout({
         className={`${inter.variable} ${playfair.variable} font-sans antialiased flex flex-col min-h-screen`}
       >
         <Navbar />
-        <main className="flex-1">
-          {children}
-        </main>
+        <main className="flex-1">{children}</main>
         <Footer />
       </body>
     </html>

@@ -17,7 +17,7 @@ export default function Home() {
       <section className="relative w-full h-[70vh] min-h-[500px] flex items-center overflow-hidden">
         <Image
           src="/images/hero_banner2.png"
-          alt="Trineta Jewels Hero Banner"
+          alt="Trinetra Jewels Hero Banner"
           fill
           priority
           className="object-cover"
@@ -31,9 +31,13 @@ export default function Home() {
               Elegance in Every Detail
             </h1>
             <p className="text-lg md:text-xl mb-8 font-light text-white/90 drop-shadow-sm">
-              Discover our curated collection of fine jewelry, crafted to perfection for your most cherished moments.
+              Discover our curated collection of fine jewelry, crafted to
+              perfection for your most cherished moments.
             </p>
-            <Button size="lg" className="bg-white text-primary hover:bg-white/90 font-medium px-8 text-lg rounded-none">
+            <Button
+              size="lg"
+              className="bg-white text-primary hover:bg-white/90 font-medium px-8 text-lg rounded-none"
+            >
               Explore Collection
             </Button>
           </div>
@@ -43,7 +47,9 @@ export default function Home() {
       {/* Main Content */}
       <section className="container mx-auto px-4 md:px-6 py-20">
         <div className="flex flex-col items-center text-center mb-12">
-          <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">Featured Pieces</h2>
+          <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">
+            Featured Pieces
+          </h2>
           <div className="w-16 h-1 bg-accent mb-8"></div>
 
           {/* Category Filter */}
@@ -53,10 +59,11 @@ export default function Home() {
                 key={category}
                 variant={activeCategory === category ? "default" : "outline"}
                 onClick={() => setActiveCategory(category)}
-                className={`rounded-full px-6 transition-all ${activeCategory === category
-                  ? "bg-primary text-primary-foreground hover:bg-primary/90"
-                  : "hover:border-accent hover:text-accent"
-                  }`}
+                className={`rounded-full px-6 transition-all ${
+                  activeCategory === category
+                    ? "bg-primary text-primary-foreground hover:bg-primary/90"
+                    : "hover:border-accent hover:text-accent"
+                }`}
               >
                 {category}
               </Button>
@@ -81,11 +88,19 @@ export default function Home() {
       {/* Brand Story Section */}
       <section className="bg-secondary/50 py-24">
         <div className="container mx-auto px-4 md:px-6 text-center max-w-3xl">
-          <h2 className="font-serif text-3xl font-bold mb-6">The Trineta Heritage</h2>
+          <h2 className="font-serif text-3xl font-bold mb-6">
+            The Trinetra Heritage
+          </h2>
           <p className="text-lg text-foreground/80 leading-relaxed mb-8">
-            Since our founding, Trineta Jewels has been dedicated to sourcing the finest gemstones and precious metals to create pieces of enduring beauty. Every design is a testament to our commitment to craftsmanship, elegance, and the timeless art of jewelry making.
+            Since our founding, Trinetra Jewels has been dedicated to sourcing
+            the finest gemstones and precious metals to create pieces of
+            enduring beauty. Every design is a testament to our commitment to
+            craftsmanship, elegance, and the timeless art of jewelry making.
           </p>
-          <Button variant="outline" className="rounded-none border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+          <Button
+            variant="outline"
+            className="rounded-none border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+          >
             Read Our Story
           </Button>
         </div>

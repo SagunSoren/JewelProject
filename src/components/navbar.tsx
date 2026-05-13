@@ -18,7 +18,7 @@ export function Navbar() {
         </div>
 
         <Link href="/" className="flex items-center gap-2">
-          <span className="font-serif text-2xl font-bold tracking-tight">TRINETA JEWELS</span>
+          <span className="font-serif text-2xl font-bold tracking-tight">TRINETRA JEWELS</span>
         </Link>
 
         <div className="flex items-center gap-2">
